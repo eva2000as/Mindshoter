@@ -1,0 +1,179 @@
+BACKUP ~Mindshoter/backup~                                       
+AUTHOR ~11210985@qq.com~   
+
+LANGUAGE ~¼òÌåÖÐÎÄ~ ~chs~ ~MindShoter\chs\setup.tra~                             
+
+BEGIN @1
+
+ADD_KIT ~Mindshoter~ 
+~Mindshoter             1 1 1 1 1 0 0 0~
+~Mindshoter 0 1 0 0 1 0 0 1 0 1 1 0 0 1 1 1 0 1 0 0 0 0 1 5 0 1 1 1 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+~Mindshoter             0      18       0      15       0      18~
+~Mindshoter             -2      2       0       0       0       0~
+~Mindshoter             0      18       0      18       0       0~
+~Mindshoter             0      18       0      18       0       0~
+~Mindshoter             0       1       1       0       1       1       1       1       0~
+~Mindshoter             0       0       0       0       0       0~
+~Mindshoter\2da\clabshot.2DA~
+~K_T_H K_T_E K_T_HE~
+~0x00040000 4~
+~shoter~
+~*  *  *  BAG29 RING06 RING40 * BOOT01 AMUL21 BRAC15 BELT10 * * * POTN52,5 POTN04,2 POTN14,5 SLNG05 * STAF20~
+ SAY @1
+ SAY @1
+ SAY @2
+
+COPY ~MindShoter/items/Xbowt01.itm~      ~override/xbowt01.itm~
+SAY NAME2 @3
+SAY UNIDENTIFIED_DESC @300
+
+COPY ~MindShoter/items/Xbowt02.itm~      ~override/xbowt02.itm~
+SAY NAME2 @3
+SAY UNIDENTIFIED_DESC @300
+
+COPY ~MindShoter/items/Xbowt03.itm~      ~override/xbowt03.itm~
+SAY NAME2 @3
+SAY UNIDENTIFIED_DESC @300
+
+COPY ~MindShoter/items/Xbowt04.itm~      ~override/xbowt04.itm~
+SAY NAME2 @4
+SAY UNIDENTIFIED_DESC @400
+
+COPY ~MindShoter/spells/Mind01.spl~      ~override/Mind01.spl~
+SAY NAME1 @7
+
+COPY ~MindShoter/spells/Mind02.spl~      ~override/Mind02.spl~
+SAY NAME1 @8
+
+COPY ~MindShoter/spells/Mind03.spl~      ~override/Mind03.spl~
+SAY NAME1 @9
+
+COPY ~MindShoter/spells/Mind04.spl~      ~override/Mind04.spl~
+SAY NAME1 @10
+
+COPY ~MindShoter/spells/Mind05.spl~      ~override/Mind05.spl~
+SAY NAME1 @11
+SAY UNIDENTIFIED_DESC @110
+
+COPY ~MindShoter/spells/Mind06.spl~      ~override/Mind06.spl~
+SAY NAME1 @12
+SAY UNIDENTIFIED_DESC @120
+
+COPY ~MindShoter/spells/msspcl01.spl~      ~override/msspcl01.spl~
+SAY NAME1 @1001
+
+COPY ~MindShoter/spells/msspcl02.spl~      ~override/msspcl02.spl~
+SAY NAME1 @1002
+
+COPY ~MindShoter/spells/msspcl03.spl~      ~override/msspcl03.spl~
+SAY NAME1 @1003
+
+COPY ~MindShoter/spells/msspcl04.spl~      ~override/msspcl04.spl~
+SAY NAME1 @1004
+
+COPY ~MindShoter/spells/msspcl05.spl~      ~override/msspcl05.spl~
+SAY NAME1 @1005
+
+COPY ~MindShoter/spells/msspcl06.spl~      ~override/msspcl06.spl~
+SAY NAME1 @1006
+
+COPY ~MindShoter/spells/msspcl07.spl~      ~override/msspcl07.spl~
+SAY NAME1 @1007
+
+COPY ~MindShoter/spells/msspcl08.spl~      ~override/msspcl08.spl~
+SAY NAME1 @1008
+
+COPY ~MindShoter/spells/msspcl09.spl~      ~override/msspcl09.spl~
+SAY NAME1 @1009
+
+COPY ~MindShoter/spells/msspcl10.spl~      ~override/msspcl10.spl~
+SAY NAME1 @1010
+
+COPY ~MindShoter/spells/msspcl11.spl~      ~override/msspcl11.spl~
+SAY NAME1 @1011
+
+COPY ~MindShoter/spells/msspcl12.spl~      ~override/msspcl12.spl~
+SAY NAME1 @1012
+
+COPY ~MindShoter/spells/msspcl13.spl~      ~override/msspcl13.spl~
+SAY NAME1 @1013
+
+COPY ~MindShoter/spells/msspcl14.spl~      ~override/msspcl14.spl~
+SAY NAME1 @1014
+
+COPY ~MindShoter/spells/msspcl15.spl~      ~override/msspcl15.spl~
+SAY NAME1 @1015
+
+COPY ~MindShoter/spells/msspcl16.spl~      ~override/msspcl16.spl~
+SAY NAME1 @1016
+
+COPY ~MindShoter/spells/msspcl17.spl~      ~override/msspcl17.spl~
+SAY NAME1 @1017
+
+COPY ~MindShoter/spells/msspcl18.spl~      ~override/msspcl18.spl~
+SAY NAME1 @1018
+
+COPY ~MindShoter/spells/msspcl19.spl~      ~override/msspcl19.spl~
+SAY NAME1 @1019
+
+COPY ~MindShoter/spells/msspcl20.spl~      ~override/msspcl20.spl~
+SAY NAME1 @1020
+
+COPY ~MindShoter/spells/msspcl21.spl~      ~override/msspcl21.spl~
+SAY NAME1 @1021
+
+COPY ~MindShoter/spells/msspcl22.spl~      ~override/msspcl22.spl~
+SAY NAME1 @1022
+
+COPY ~MindShoter/spells/msspcl23.spl~      ~override/msspcl23.spl~
+SAY NAME1 @1023
+
+COPY ~MindShoter/spells/msspcl24.spl~      ~override/msspcl24.spl~
+SAY NAME1 @1024
+
+COPY ~MindShoter/spells/msspcl25.spl~      ~override/msspcl25.spl~
+SAY NAME1 @1025
+
+COPY ~MindShoter/spells/msspcl26.spl~      ~override/msspcl26.spl~
+SAY NAME1 @1026
+
+COPY ~MindShoter/spells/msspcl27.spl~      ~override/msspcl27.spl~
+SAY NAME1 @1027
+
+COPY ~MindShoter/spells/msspcl28.spl~      ~override/msspcl28.spl~
+SAY NAME1 @1028
+SAY UNIDENTIFIED_DESC @1128
+
+COPY ~MindShoter/spells/msspcl29.spl~      ~override/msspcl29.spl~
+SAY NAME1 @1029
+SAY UNIDENTIFIED_DESC @1129
+
+COPY ~MindShoter/spells/msspcl90.spl~      ~override/msspcl90.spl~
+SAY NAME1 @90
+SAY UNIDENTIFIED_DESC @900
+
+COPY ~MindShoter/spells/msspcl91.spl~      ~override/msspcl91.spl~
+SAY NAME1 @91
+SAY UNIDENTIFIED_DESC @901
+
+COPY ~MindShoter/spells/msspcl87.spl~      ~override/msspcl87.spl~
+SAY NAME1 @87
+SAY UNIDENTIFIED_DESC @400
+
+COPY ~MindShoter/spells/msspcl88.spl~      ~override/msspcl88.spl~
+SAY NAME1 @88
+SAY UNIDENTIFIED_DESC @880
+
+COPY ~MindShoter/spells/msspcl99.spl~      ~override/msspcl99.spl~
+SAY NAME1 @3
+SAY UNIDENTIFIED_DESC @300
+
+COPY ~MindShoter/spells/msbc1.spl~      ~override/msbc1.spl~
+
+COPY ~MindShoter/2da~ ~override~
+
+COPY ~MindShoter/bam~ ~override~
+
+COPY ~MindShoter/eff~ ~override~
+
+AT_INTERACTIVE_EXIT ~VIEW Mindshoter\chs\readme.txt~
